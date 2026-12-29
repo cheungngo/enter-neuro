@@ -1,6 +1,6 @@
 [package]
 name = "enter-neuro"
-version = "0.2.0"
+version = "0.3.0"
 sis_version = "4.4"
 kis_version = "2.0"
 bar_increment = 0
@@ -33,5 +33,5 @@ is_premise = false
 host_c_rejected = true
 cortical_register_bar = "0/3"
 time_machine_bar = "0/3"
-algorithms_implemented = 24
+algorithms_implemented = 80
 emergence_bridges_mapped = 11

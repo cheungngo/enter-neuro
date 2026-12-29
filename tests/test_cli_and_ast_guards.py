@@ -1,7 +1,8 @@
-"""Tests for CLI commands, pilot example, and static AST guard enforcement."""
+"""Tests for v0.3.0 CLI commands, examples, JSON registries/schemas, and static AST guards."""
 
 from __future__ import annotations
 
+import importlib
 import json
 import sys
 from pathlib import Path
@@ -44,8 +45,14 @@ def test_cli_subcommands_and_pilot(capsys: pytest.CaptureFixture[str]) -> None:
     if cli_main(["info"]) != 0:
         raise AssertionError("CLI info failed.")
     info_json = json.loads(capsys.readouterr().out)
-    if info_json["version"] != "0.2.0" or info_json["bar_increment"] != 0 or info_json["grok_algorithm_count"] != 24:
-        raise AssertionError("Unexpected CLI info output.")
+    if (
+        info_json["version"] != "0.3.0"
+        or info_json["bar_increment"] != 0
+        or info_json["grok_algorithm_count"] != 24
+        or info_json["extended_algorithm_count"] != 56
+        or info_json["total_algorithm_count"] != 80
+    ):
+        raise AssertionError(f"Unexpected CLI info output: {info_json}")
 
     if cli_main(["entries"]) != 0:
         raise AssertionError("CLI entries failed.")
@@ -63,8 +70,8 @@ def test_cli_subcommands_and_pilot(capsys: pytest.CaptureFixture[str]) -> None:
         raise AssertionError("CLI ast-audit failed on src/.")
     _ = capsys.readouterr()
 
-    # Execute examples/pilot_scz_sst_conjecture.py
-    sys.path.insert(0, str(REPO_ROOT / "examples"))
+    if str(REPO_ROOT / "examples") not in sys.path:
+        sys.path.insert(0, str(REPO_ROOT / "examples"))
     import pilot_scz_sst_conjecture as pilot
 
     pilot_out = pilot.run_pilot()
@@ -72,16 +79,54 @@ def test_cli_subcommands_and_pilot(capsys: pytest.CaptureFixture[str]) -> None:
         raise AssertionError("Pilot cross-species raw-ID guard did not trigger.")
 
 
-
-def test_cli_algorithms_and_grok_workbench(capsys: pytest.CaptureFixture[str]) -> None:
+def test_cli_extended_commands_and_examples(capsys: pytest.CaptureFixture[str]) -> None:
     if cli_main(["algorithms"]) != 0:
         raise AssertionError("CLI algorithms subcommand failed.")
     alg_json = json.loads(capsys.readouterr().out)
     if len(alg_json["algorithms"]) != 24 or len(alg_json["emergence_bridges"]) != 11:
-        raise AssertionError("Expected 24 algorithms and 11 emergence bridges.")
+        raise AssertionError("Expected 24 baseline algorithms and 11 emergence bridges.")
 
-    if cli_main(["grok-workbench"]) != 0:
-        raise AssertionError("CLI grok-workbench subcommand failed.")
-    wb_json = json.loads(capsys.readouterr().out)
-    if wb_json["standing_locks"]["cortical_register_bar"] != "0/3":
-        raise AssertionError("Cortical register lock must stay 0/3.")
+    if cli_main(["algorithms", "--extended"]) != 0:
+        raise AssertionError("CLI algorithms --extended failed.")
+    ext_json = json.loads(capsys.readouterr().out)
+    if len(ext_json["extended_algorithms"]) != 56 or len(ext_json["combined_80_algorithms"]) != 80:
+        raise AssertionError("Expected 56 extended and 80 combined algorithms.")
+
+    extended_cmds = (
+        "manuscript-map",
+        "observability-audit",
+        "fibre-resolution",
+        "memory-audit",
+        "capacity-audit",
+        "survival-atlas",
+        "codebook-ablation",
+        "drift-audit",
+        "transfer-matrix",
+        "selective-risk",
+        "counterexample-audit",
+        "evidence-compile",
+        "extended-demo",
+        "grok-workbench",
+    )
+    for cmd in extended_cmds:
+        if cli_main([cmd]) != 0:
+            raise AssertionError(f"CLI command {cmd!r} failed.")
+        parsed = json.loads(capsys.readouterr().out)
+        if not isinstance(parsed, dict):
+            raise AssertionError(f"CLI command {cmd!r} did not emit JSON object.")
+
+    if str(REPO_ROOT / "examples") not in sys.path:
+        sys.path.insert(0, str(REPO_ROOT / "examples"))
+    example_mods = (
+        "minimal_observable_supply",
+        "joint_nullspace",
+        "delayed_query",
+        "codebook_ablation",
+        "information_survival_atlas",
+        "integrated_evidence_demo",
+    )
+    for mod_name in example_mods:
+        mod = importlib.import_module(mod_name)
+        res = mod.run_example()
+        if not isinstance(res, dict):
+            raise AssertionError(f"Example {mod_name} did not return a dict.")

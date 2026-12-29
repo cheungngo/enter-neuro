@@ -1,9 +1,9 @@
 {
   "schema": "ENTER-SHA256-MANIFEST/2.0",
-  "package": "enter-neuro/0.2.0",
-  "generated_utc": "2026-12-29T07:01:45Z",
-  "file_count": 49,
-  "merkle_root": "9976054a0146b8eec2da65fd031e760af2db87443b607bfd4501f4e328d1506e",
+  "package": "enter-neuro/0.3.0",
+  "generated_utc": "2026-12-29T12:23:40Z",
+  "file_count": 96,
+  "merkle_root": "3ea2cefe52595cff0de30e057a0cf4b55d5ea9d210566ea517793522412bb455",
   "bar_increment": 0,
   "files": [
     {
@@ -18,12 +18,12 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "8a7f837e3f6d46f33b11ecb0ea66383a282b2291888f58d2b9d022223e18f4f6",
-      "bytes": 2177
+      "sha256": "c839644ac84f5f98146fee373f1c7a1a67ca18e406555846c48010fc813ad52a",
+      "bytes": 3850
     },
     {
       "path": "CITATION.cff",
-      "sha256": "bd569b486b474dda9497850453a2fb53104b88068fe8065d2f0641d62aad1fe0",
+      "sha256": "a0fae6cb3f242aa409cc8b3bb45a39ec36bad8f07294aaee03048eec0dc80c32",
       "bytes": 599
     },
     {
@@ -33,8 +33,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "a0db027a4809b96a6703dbba493ed7aa1be0d4236d2b4ed52dbd2073558797f1",
-      "bytes": 6576
+      "sha256": "23c20c3048d0b1a16c0042d7d7ad5bea7487a19887f1e0f97149265e58c5dce6",
+      "bytes": 4220
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -43,13 +43,78 @@
     },
     {
       "path": "compatibility.toml",
-      "sha256": "6f02744864869d662a4dfba485177781cb833a90a0516371ae9cab5e00580922",
+      "sha256": "04b457af57b648e0840649f3e6b9470f2dc30932b39fe3a94304ee5d34bac7ad",
       "bytes": 859
+    },
+    {
+      "path": "docs/ENTER_NEURO_EXTENDED_ALGORITHMIC_SUITE_v0.3.0.md",
+      "sha256": "d6ece7a3b7bac8d813a70b88de1e7b4a62b119ef1e2a7c52dd806c431426f1a7",
+      "bytes": 95716
+    },
+    {
+      "path": "docs/evidence_compiler.md",
+      "sha256": "332656b06e16e8d1223e558c93ca41092e5dd07fa867c4a61dc808408c303176",
+      "bytes": 1535
+    },
+    {
+      "path": "docs/mathematical_transfer_policy.md",
+      "sha256": "0bed6507bbd4e9cd7f8b9674154b872719d0f96bd55e94ddb9e5bdc3d0e41250",
+      "bytes": 1063
+    },
+    {
+      "path": "docs/memory_and_access.md",
+      "sha256": "61208c125eba954ae5d1cc2740dfa50571a85415caae80bea460fb286dcb0dca",
+      "bytes": 1317
+    },
+    {
+      "path": "docs/observability.md",
+      "sha256": "0c8c87b434b054386d3bf0d085bdae7ab1b2a477d59f4e1f08f29e735a4f8957",
+      "bytes": 1731
+    },
+    {
+      "path": "docs/representation_geometry.md",
+      "sha256": "d72fc53e0b747440deb8087424c9bee4d3c4413680538876e96ac89d92457fda",
+      "bytes": 1490
+    },
+    {
+      "path": "docs/validation_protocol.md",
+      "sha256": "a5391909c4b3d88f01f1bd8555911e4af4cd7718c48d1035664c097d1216f475",
+      "bytes": 1071
+    },
+    {
+      "path": "examples/codebook_ablation.py",
+      "sha256": "90a19108bfe8abe7f5882ddbbf1b3d3e975c92b180a0dd4373abbe7f3dfcce15",
+      "bytes": 1068
+    },
+    {
+      "path": "examples/delayed_query.py",
+      "sha256": "badbf497212d0fe742fcb637b549172979649c39d2e9e8e3cc34559047ffcd0c",
+      "bytes": 1370
     },
     {
       "path": "examples/grok_exhaustive_neuro_workbench.py",
       "sha256": "9283ed43c1cbd63a328fb81d4864d8c0ea50335b56a675ab656c8f641d027c7f",
       "bytes": 4886
+    },
+    {
+      "path": "examples/information_survival_atlas.py",
+      "sha256": "ae5715a4ccee887991fd721062a77f59f276758d9dbc4790b99d908c0596da14",
+      "bytes": 1325
+    },
+    {
+      "path": "examples/integrated_evidence_demo.py",
+      "sha256": "809c2f387351f343ad977dc11b8874304078fc4f05a9513edf4b0072160cac1b",
+      "bytes": 1576
+    },
+    {
+      "path": "examples/joint_nullspace.py",
+      "sha256": "d780ee654eb8d9f81b71661ce10b740896b31ff0b1fed2667da8344263f0ef83",
+      "bytes": 924
+    },
+    {
+      "path": "examples/minimal_observable_supply.py",
+      "sha256": "41b0858630d35d3ce776709df579019647682464d9c31a7ef1c5ab000026d50a",
+      "bytes": 1170
     },
     {
       "path": "examples/pilot_scz_sst_conjecture.py",
@@ -58,13 +123,23 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "9754b93c47769536897e3763393a18478a86dc61a4a31d99275469d8b4def4af",
+      "sha256": "18e82c158267c314b97da6d31d8283f53a4416edfd8c5a405eb054899c7fe916",
       "bytes": 1722
     },
     {
       "path": "registries/conjectures_neuro.toml",
       "sha256": "bc9f896a8fbc914d4daf941ac63bc8942448c46f2f649b17b13f0d048ebe283a",
       "bytes": 1526
+    },
+    {
+      "path": "registries/evidence_statuses.json",
+      "sha256": "28ea33c5e762bf3ad3ce7311575116d40901d588f1ee76f233083abf25dda7da",
+      "bytes": 1578
+    },
+    {
+      "path": "registries/extended_algorithms.json",
+      "sha256": "15d7fd0e42449e37a259d2fcd96fc5d1dfb743025fdd5d890bdf9dcb1266de7a",
+      "bytes": 157913
     },
     {
       "path": "registries/grok_manuscript_crosswalk.toml",
@@ -77,9 +152,34 @@
       "bytes": 2029
     },
     {
+      "path": "registries/manuscript_sources.json",
+      "sha256": "e2631d1294db02f3cf51c375f1b2fa0585f93339f3a3b317927463c52b61bbb2",
+      "bytes": 5930
+    },
+    {
       "path": "registries/modalities.toml",
       "sha256": "82b479324de3f3db6a559a51f9fb3c7460bc913e15520d909ce66a5debb30474",
       "bytes": 3629
+    },
+    {
+      "path": "registries/observation_contracts.json",
+      "sha256": "f578a739f6464f39ccbae1e6549ae29734f1ce803aea343a8fa815cb0da7ae8c",
+      "bytes": 3324
+    },
+    {
+      "path": "schemas/evidence_artifact.schema.json",
+      "sha256": "50f7ded046001735881c84d65a38937a66411ce8ee9c29be22c7874b273c0bf7",
+      "bytes": 1973
+    },
+    {
+      "path": "schemas/extended_algorithm.schema.json",
+      "sha256": "557109c402614a04994d77f582dd00b04bf4a15ea8172bbd565d21613532bc9e",
+      "bytes": 2360
+    },
+    {
+      "path": "schemas/fibre_resolution.schema.json",
+      "sha256": "1cf29a3e4531d4c5d8d9497576c892181bd897c5f1745117024bf997fc6565b8",
+      "bytes": 1475
     },
     {
       "path": "schemas/neuro-kis2-bridge-v1.schema.json",
@@ -92,9 +192,14 @@
       "bytes": 1440
     },
     {
+      "path": "schemas/observation_contract.schema.json",
+      "sha256": "0c8597ec9abdcb0608f78637c9d1a70070ca33e8abdbd2ba78d8b7e3f72a6254",
+      "bytes": 1169
+    },
+    {
       "path": "src/enter_neuro/__init__.py",
-      "sha256": "258d525ea3544e6999aab2e7762c5272b376d94d870868206037df71cf00a916",
-      "bytes": 7716
+      "sha256": "1122d53f84c5f71724f4290dc29802d1e04da4862d18c70e3106f4e957dd5382",
+      "bytes": 16708
     },
     {
       "path": "src/enter_neuro/__main__.py",
@@ -108,7 +213,7 @@
     },
     {
       "path": "src/enter_neuro/_version.py",
-      "sha256": "f0183b27163b752e1292567357fa2fe1059471f0b5d82eba32c743181f31d2a3",
+      "sha256": "dc4d3719f11299ddcfcc149b749de376f683d4d554b6b350df25c74a4b6869fc",
       "bytes": 312
     },
     {
@@ -128,8 +233,93 @@
     },
     {
       "path": "src/enter_neuro/cli.py",
-      "sha256": "5821a668577df8d6d61873ab8cfa7d48a410bed0d6963aed58fb2e212d535949",
-      "bytes": 8103
+      "sha256": "42fc3048b8cbef25ffcdaa2b57dc2094b44acb3170a5eec1ffb420fe538e956e",
+      "bytes": 20134
+    },
+    {
+      "path": "src/enter_neuro/extended/__init__.py",
+      "sha256": "dd305bab9075a4b88a0e98a2245c60dce97b0c476c3c0c3fba0282b8b86034ca",
+      "bytes": 9834
+    },
+    {
+      "path": "src/enter_neuro/extended/capacity.py",
+      "sha256": "992f1438da30cc6f62772de17d4ca6273c2c4dac6d42673f65c2481e7958ade8",
+      "bytes": 10561
+    },
+    {
+      "path": "src/enter_neuro/extended/contracts.py",
+      "sha256": "ff7831c6365b374e71b62ade170e37cd7635b5ee328f65cade05023987ef66f0",
+      "bytes": 6141
+    },
+    {
+      "path": "src/enter_neuro/extended/counterexamples.py",
+      "sha256": "788b97516d874970ed11c5751caddeca722bc06951ac5e2ae156b505138fb223",
+      "bytes": 3965
+    },
+    {
+      "path": "src/enter_neuro/extended/drift.py",
+      "sha256": "ed80ad356cc77dc90da98f0e074ee1a59a6194037bbb656500605082d22c9579",
+      "bytes": 2062
+    },
+    {
+      "path": "src/enter_neuro/extended/evidence.py",
+      "sha256": "17648437efaadb9be2cede6700ce17bf722ba035899cbe723b5c893a5e556d1f",
+      "bytes": 12512
+    },
+    {
+      "path": "src/enter_neuro/extended/fibre_resolution.py",
+      "sha256": "d002326cc01ae7ecbbf6ef09d02632070605690bf0eda0eddbcb54169bdf3d87",
+      "bytes": 15280
+    },
+    {
+      "path": "src/enter_neuro/extended/geometry.py",
+      "sha256": "9c916908c2d3687603aff10d04683c24725dbefe942367dc64744787aa3ad57f",
+      "bytes": 19094
+    },
+    {
+      "path": "src/enter_neuro/extended/memory.py",
+      "sha256": "791c74c1391b6553c1fb8e9322f2997e5d6bf7de8c87e732d37ca84cd6b2bf64",
+      "bytes": 24480
+    },
+    {
+      "path": "src/enter_neuro/extended/multimodal.py",
+      "sha256": "ec514c03455ab6c8df9e7d91a13d53b7a92a5f9d9a1d0ffefbdb6b44876d8864",
+      "bytes": 24391
+    },
+    {
+      "path": "src/enter_neuro/extended/observability.py",
+      "sha256": "2a05f8891c8da11fe6adf32a326ab9c1b64173a6ee07ea4632822cbd6b0c7c4a",
+      "bytes": 23002
+    },
+    {
+      "path": "src/enter_neuro/extended/recurrent.py",
+      "sha256": "d6025ae38de8e4323b075ee4a8ad60588c9a9e413e2b091aaea8215511a5111f",
+      "bytes": 5913
+    },
+    {
+      "path": "src/enter_neuro/extended/registry.py",
+      "sha256": "85f699ab37844b6f71e8d17c2acd4d296d71d89939284da6d34c67251320ce7e",
+      "bytes": 17460
+    },
+    {
+      "path": "src/enter_neuro/extended/resilience.py",
+      "sha256": "62f50cbb60348f862e64b4c3e75e0a99d9ccd45164d4bef78457a7d0922a915a",
+      "bytes": 16339
+    },
+    {
+      "path": "src/enter_neuro/extended/selective_decoder.py",
+      "sha256": "a1e54253c749941e2505812453e6ece1ebf0d3f98a7d0fd2b55fdddfc1f86bd3",
+      "bytes": 4141
+    },
+    {
+      "path": "src/enter_neuro/extended/survival_atlas.py",
+      "sha256": "7e459880cdcd1f7f7404983742f7429073b9631b29e289b0c0df1586007e3e69",
+      "bytes": 5334
+    },
+    {
+      "path": "src/enter_neuro/extended/uncertainty.py",
+      "sha256": "2558c16df64984d6f9cb2bc3ccf71227d82ff1be34aa71f79d373fe1e93081ab",
+      "bytes": 22812
     },
     {
       "path": "src/enter_neuro/firewalls.py",
@@ -207,14 +397,59 @@
       "bytes": 23214
     },
     {
+      "path": "tests/extended/test_capacity.py",
+      "sha256": "0c5bdd8bed2ede6e846d2b7d0625274cce2b20ea65ad4e43c3e234e3a2d96f17",
+      "bytes": 4007
+    },
+    {
+      "path": "tests/extended/test_drift.py",
+      "sha256": "7552048b67397494c2d95bf76b11f7d8a7b3f40d818d063b37c797d05e030e10",
+      "bytes": 1725
+    },
+    {
+      "path": "tests/extended/test_evidence.py",
+      "sha256": "d313297aa2507b4f1a3390676d5bf721ac6783d6875015c50878954a21663263",
+      "bytes": 5683
+    },
+    {
+      "path": "tests/extended/test_fibre_resolution.py",
+      "sha256": "656773176ef492fcd6b1d4b0b8cb0164a92e6c208f82c0eb20caba7de65d2543",
+      "bytes": 2614
+    },
+    {
+      "path": "tests/extended/test_geometry.py",
+      "sha256": "ea851086029f37e942f45eb3a3550f8fd7665d706c2b2b6550eb493ef5a874a2",
+      "bytes": 3920
+    },
+    {
+      "path": "tests/extended/test_memory.py",
+      "sha256": "5fa9adf9ff875974d244b3db69d7539a6dd67050fd8f1f3e042fef675d7f5506",
+      "bytes": 5046
+    },
+    {
+      "path": "tests/extended/test_observability.py",
+      "sha256": "8c4e7d993960746514d2e1d1fc30d93829316416f3f4fb00d341358ca85f52e3",
+      "bytes": 6019
+    },
+    {
+      "path": "tests/extended/test_recurrent.py",
+      "sha256": "e7bf5e52f12d55ea91af03363e2d8f7eb540f3bc93e7cb41c3f9c1484e173273",
+      "bytes": 4613
+    },
+    {
+      "path": "tests/extended/test_uncertainty.py",
+      "sha256": "3f5deb84f5655f911b010243c97086333912b0f2035abc64bc43802674feaaa9",
+      "bytes": 8403
+    },
+    {
       "path": "tests/test_adapter_and_gates.py",
       "sha256": "04f253a1963943e3d0c32e059a3c3a54c15b3bb93e601f0ff31e887faaad3d21",
       "bytes": 6092
     },
     {
       "path": "tests/test_cli_and_ast_guards.py",
-      "sha256": "cdda74548df0514ef3534e9368a303267c203de0e3e4b0827646c3f95ec92580",
-      "bytes": 3538
+      "sha256": "4f2ca9d8371c6ffcfbbe7a6b117536a6c63bea9fd1ab52d7d6b2a575be2b34c9",
+      "bytes": 5057
     },
     {
       "path": "tests/test_contracts_and_lifted.py",

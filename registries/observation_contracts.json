@@ -1,0 +1,132 @@
+{
+  "schema": "ENTER-NEURO-OBSERVATION-CONTRACTS/0.3.0",
+  "documentary_analogy": [
+    "Math00-B",
+    "Psy04-B",
+    "En03-A"
+  ],
+  "contract_count": 7,
+  "contracts": [
+    {
+      "contract_id": "OBS-C1-DISCRETE-TOKEN-ONLY",
+      "permitted_inputs": [
+        "braintoken_ids"
+      ],
+      "target_outputs": [
+        "task_target"
+      ],
+      "memory_policy": "RESET_PER_UNIT",
+      "permitted_controls": [],
+      "max_lookahead_steps": 0,
+      "allows_subject_identity": false,
+      "allows_session_metadata": false
+    },
+    {
+      "contract_id": "OBS-C2-TOKEN-PLUS-COORDINATES",
+      "permitted_inputs": [
+        "braintoken_ids",
+        "patch_coordinates"
+      ],
+      "target_outputs": [
+        "task_target"
+      ],
+      "memory_policy": "RESET_PER_UNIT",
+      "permitted_controls": [
+        "sampling_rate_hz"
+      ],
+      "max_lookahead_steps": 0,
+      "allows_subject_identity": false,
+      "allows_session_metadata": false
+    },
+    {
+      "contract_id": "OBS-C3-QUANTIZED-LATENT-64D",
+      "permitted_inputs": [
+        "quantized_latent_64d",
+        "patch_coordinates"
+      ],
+      "target_outputs": [
+        "task_target"
+      ],
+      "memory_policy": "RESET_PER_UNIT",
+      "permitted_controls": [
+        "sampling_rate_hz"
+      ],
+      "max_lookahead_steps": 0,
+      "allows_subject_identity": false,
+      "allows_session_metadata": false
+    },
+    {
+      "contract_id": "OBS-C4-PRE-QUANTIZED-CONTINUOUS",
+      "permitted_inputs": [
+        "continuous_latent_64d",
+        "patch_coordinates"
+      ],
+      "target_outputs": [
+        "task_target"
+      ],
+      "memory_policy": "RESET_PER_UNIT",
+      "permitted_controls": [
+        "sampling_rate_hz"
+      ],
+      "max_lookahead_steps": 0,
+      "allows_subject_identity": false,
+      "allows_session_metadata": false
+    },
+    {
+      "contract_id": "OBS-C5-CAUSAL-BOUNDED-MEMORY",
+      "permitted_inputs": [
+        "braintoken_ids",
+        "patch_coordinates"
+      ],
+      "target_outputs": [
+        "delayed_query_target"
+      ],
+      "memory_policy": "CAUSAL_WITHIN_TRIAL_ONLY",
+      "permitted_controls": [
+        "query_cue_post_delay"
+      ],
+      "max_lookahead_steps": 0,
+      "allows_subject_identity": false,
+      "allows_session_metadata": false
+    },
+    {
+      "contract_id": "OBS-C6-MULTIMODAL-SYNCHRONIZED",
+      "permitted_inputs": [
+        "braintoken_ids_neural",
+        "braintoken_ids_behavior",
+        "patch_coordinates"
+      ],
+      "target_outputs": [
+        "joint_state_target"
+      ],
+      "memory_policy": "RESET_PER_UNIT",
+      "permitted_controls": [
+        "sampling_rate_hz",
+        "modality_mask"
+      ],
+      "max_lookahead_steps": 0,
+      "allows_subject_identity": false,
+      "allows_session_metadata": false
+    },
+    {
+      "contract_id": "OBS-C7-DECLARED-COVARIATE-ADJUSTED",
+      "permitted_inputs": [
+        "donor_pseudobulk_tokens"
+      ],
+      "target_outputs": [
+        "donor_phenotype"
+      ],
+      "memory_policy": "DONOR_LEVEL_AGGREGATE",
+      "permitted_controls": [
+        "age",
+        "sex",
+        "site_batch",
+        "pmi_or_head_motion"
+      ],
+      "max_lookahead_steps": 0,
+      "allows_subject_identity": false,
+      "allows_session_metadata": true
+    }
+  ],
+  "bar_increment": 0
+}

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enter-neuro"
-version = "0.2.0"
+version = "0.3.0"
 description = "ENTER-NEURO: Audited BrainToken electrophysiological, neuroimaging, and behavioral bridge for ENTER-Genomics and ENTER-Conjectures (ENTER-SIS 4.4 / ENTER-KIS 2.0)."
 readme = "README.md"
 license = "MIT"

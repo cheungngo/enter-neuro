@@ -1,0 +1,58 @@
+{
+  "schema": "ENTER-NEURO-EVIDENCE-STATUSES/0.3.0",
+  "evidence_levels": [
+    "LEVEL_0_DOCUMENTARY_ANALOGY",
+    "LEVEL_1_MATHEMATICAL_SPECIFICATION",
+    "LEVEL_2_EXECUTABLE_IMPLEMENTATION",
+    "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+    "LEVEL_4_REAL_DATA_EVALUATION",
+    "LEVEL_5_INDEPENDENT_COHORT_REPLICATION",
+    "LEVEL_6_INDEPENDENTLY_REPRODUCED_RESULT"
+  ],
+  "evidence_dimension_statuses": [
+    "NOT_EVALUATED",
+    "INSUFFICIENT_EVIDENCE",
+    "FAILED",
+    "PARTIAL",
+    "PASSED_DECLARED_TEST",
+    "CERTIFIED_UNDER_ASSUMPTIONS"
+  ],
+  "provenance_classes": [
+    "DOCUMENTARY_TRANSFER",
+    "COMPOSITE_TRANSFER",
+    "STANDARD_EXTENSION",
+    "ORIGINAL_PROPOSAL"
+  ],
+  "mandatory_gates": [
+    "observation_contract",
+    "group_independence",
+    "target_definition",
+    "calibration_integrity",
+    "uncertainty_reporting",
+    "source_provenance"
+  ],
+  "cgna_verdicts": [
+    "COUNTEREXAMPLE_FOUND",
+    "NO_COUNTEREXAMPLE_FOUND",
+    "EXHAUSTIVE_FINITE_PASS",
+    "CERTIFIED_BOUND",
+    "INVALID_TEST_DOMAIN",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "transfer_policy": {
+    "transfer_status": "ANALOGY_DECLARED",
+    "is_premise": false,
+    "BAR_INCREMENT": 0,
+    "host_c_created": false,
+    "cortical_register_bar": "0/3",
+    "time_machine_bar": "0/3"
+  },
+  "scientific_policy": {
+    "biological_mechanism_identified": false,
+    "causal_identification_established": false,
+    "quantum_process_identified": false,
+    "clinical_validity_established": false,
+    "independent_replication": false,
+    "mathematical_novelty_verified": false
+  }
+}

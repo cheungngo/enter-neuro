@@ -1,0 +1,4574 @@
+{
+  "schema": "ENTER-NEURO-EXTENDED-ALGORITHM-REGISTRY/0.3.0",
+  "package": "enter-neuro",
+  "version": "0.3.0",
+  "baseline_algorithm_count": 24,
+  "extended_algorithm_count": 56,
+  "total_algorithm_count": 80,
+  "transfer_policy": {
+    "transfer_status": "ANALOGY_DECLARED",
+    "is_premise": false,
+    "BAR_INCREMENT": 0,
+    "host_c_created": false,
+    "cortical_register_bar": "0/3",
+    "time_machine_bar": "0/3"
+  },
+  "scientific_policy": {
+    "biological_mechanism_identified": false,
+    "causal_identification_established": false,
+    "quantum_process_identified": false,
+    "clinical_validity_established": false,
+    "independent_replication": false,
+    "mathematical_novelty_verified": false
+  },
+  "extended_algorithms": [
+    {
+      "algorithm_id": "EN-ALG-25",
+      "function": "minimal_observable_supply",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Coeff-Supply-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-26",
+      "function": "joint_nullspace_defect",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Fibre-Res-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-27",
+      "function": "conditional_fibre_refinement",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-28",
+      "function": "hidden_rule_bayes_ceiling",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-D",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-29",
+      "function": "observational_equivalence_partition",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-30",
+      "function": "hypercube_affinity_risk_audit",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math02-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-31",
+      "function": "observation_deadline_inversion",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "I-D-Deadline-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-32",
+      "function": "nonlinear_identifiability_gap",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em13-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Fibre-Res-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-33",
+      "function": "complete_accessible_memory_audit",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-34",
+      "function": "delayed_query_benchmark",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-35",
+      "function": "query_freshness_audit",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-36",
+      "function": "persistent_register_control",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-37",
+      "function": "distributed_population_recovery",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math02-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-38",
+      "function": "retained_weight_inversion",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P2",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math02-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-39",
+      "function": "temporal_information_half_life",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em10-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-40",
+      "function": "multirate_observability_gramian",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em10-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-41",
+      "function": "cue_margin_certificate",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-42",
+      "function": "pruning_schedule_equivalence",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-43",
+      "function": "recurrent_perturbation_certificate",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.recurrent",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-44",
+      "function": "structural_memory_index",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-45",
+      "function": "repair_budget_optimizer",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-46",
+      "function": "rule_switch_observability",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.recurrent",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-D",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-47",
+      "function": "probe_attribution_decomposition",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-48",
+      "function": "equal_performance_stress_gap",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-49",
+      "function": "effective_rank_spectrum",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math04-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-50",
+      "function": "spectral_subspace_stability",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-51",
+      "function": "local_global_gluing_audit",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em09-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Fibre-Res-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-52",
+      "function": "persistent_cycle_stability",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P2",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Chrono-NoClock-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-53",
+      "function": "cross_checkpoint_geometry_transport",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math06-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-54",
+      "function": "multiscale_geometry_commutator",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-Smoothing-Residue-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-55",
+      "function": "representation_tail_budget",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.capacity",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-56",
+      "function": "codebook_effective_capacity",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.capacity",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math04-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-57",
+      "function": "scheduled_ancestor_audit",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-58",
+      "function": "observation_boundary_audit",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-59",
+      "function": "multimodal_coupling_bounds",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-60",
+      "function": "cross_modal_redundancy_synergy",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-61",
+      "function": "temporal_directionality_controls",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "STANDARD_EXTENSION",
+      "documentary_sources": [],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-62",
+      "function": "population_overlap_audit",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-Host-Transfer-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-63",
+      "function": "mechanism_nonuniqueness_audit",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-64",
+      "function": "matched_intervention_contrast",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-D",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-65",
+      "function": "hierarchical_exchangeability_audit",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-66",
+      "function": "cluster_effective_sample_size",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "STANDARD_EXTENSION",
+      "documentary_sources": [],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-67",
+      "function": "missingness_sensitivity_envelope",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-68",
+      "function": "groupwise_calibration_shift",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "STANDARD_EXTENSION",
+      "documentary_sources": [],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-69",
+      "function": "polynomial_drift_annihilator",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.drift",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-DM-Mind-Obs-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-DM-Mind-Obs-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-70",
+      "function": "sequential_evidence_portfolio",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math07-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-71",
+      "function": "nested_uncertainty_propagation",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math08-A-v3",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-72",
+      "function": "replication_consistency_audit",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math08-A-v3",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-73",
+      "function": "neural_fibre_resolution_engine",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.fibre_resolution",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Coeff-Supply-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Fibre-Res-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-74",
+      "function": "token_information_survival_atlas",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.survival_atlas",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "EntPhil-v2",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-75",
+      "function": "counterfactual_codebook_ablation",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.capacity",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Red06-K",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-76",
+      "function": "cross_scale_observability_frontier",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.survival_atlas",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math08-A-v3",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em09-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-77",
+      "function": "neural_evidence_transport_matrix",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-Host-Transfer-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-78",
+      "function": "ambiguity_aware_selective_decoder",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.selective_decoder",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-79",
+      "function": "counterexample_guided_neural_audit",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.counterexamples",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "X-Enter",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-80",
+      "function": "enter_neural_evidence_compiler",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.evidence",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math08-A-v3",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-Em13-Unified-Synthesis",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    }
+  ],
+  "combined_80_algorithms": [
+    {
+      "algorithm_id": "EN-ALG-01",
+      "function": "destructive_readout_vs_decoder_audit",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.readout_and_fibres",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "EntPhil-v2",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math00-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math00-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-02",
+      "function": "observational_fibre_ambiguity_audit",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.readout_and_fibres",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-03",
+      "function": "ancillary_marginal_joint_fibre_defect",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.readout_and_fibres",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Fibre-Res-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-04",
+      "function": "positive_orbit_readout_closure_test",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.readout_and_fibres",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "X-Enter",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "X-Enter-ST",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-05",
+      "function": "cyclic_clock_orbit_ceiling_audit",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.clocks_and_holonomy",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Clock-Bandwidth-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Clock-Bandwidth-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Series-I-IB-Enter-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-06",
+      "function": "two_rate_coprime_clock_dealiasing",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.clocks_and_holonomy",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em10-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "P1-TwoClock-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math05-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-07",
+      "function": "periodic_winding_ambiguity_detector",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.clocks_and_holonomy",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Chrono-NoClock-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Series-X-Enter-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-08",
+      "function": "conical_collar_holonomy_audit",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.clocks_and_holonomy",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "P2-Holonomy-ST-v2",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em10-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-09",
+      "function": "codebook_saturation_and_branch_floor",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.channels_and_thermal",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Red06-K",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Red06-L",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Red06-N",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-10",
+      "function": "epoch_loss_replacement_pilot",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.channels_and_thermal",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Series-I-IB-Enter-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em05-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-11",
+      "function": "finite_history_memory_ceiling",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.channels_and_thermal",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Series-I-IB-Enter-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En02-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-12",
+      "function": "thermal_energy_reset_recovery_frontier",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.channels_and_thermal",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En-Thermal-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En-Thermal-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En-Thermal-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En-Thermal-E",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math03-D",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-13",
+      "function": "schoenberg_euclidean_gram_embeddability",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.emergence_and_tomography",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math06-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em08-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-14",
+      "function": "multimode_hankel_echo_recovery",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.emergence_and_tomography",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em08-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-15",
+      "function": "projected_fisher_schur_uniqueness",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.emergence_and_tomography",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em13-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En10-QFI-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-16",
+      "function": "dyadic_multiscale_smoothing_residue",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.emergence_and_tomography",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-Smoothing-Residue-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em09-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em09-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Prob02-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-17",
+      "function": "ville_anytime_valid_eprocess",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.dual_ledger_and_cortical",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-DM-Mind-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math07-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-18",
+      "function": "abba_constant_linear_drift_cancellation",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.dual_ledger_and_cortical",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-DM-Mind-Obs-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-DM-Mind-Obs-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-19",
+      "function": "fannes_audenaert_petz_continuity_bound",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.dual_ledger_and_cortical",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-DM-Mind-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em12-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-20",
+      "function": "disformal_host_cone_transfer_audit",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.dual_ledger_and_cortical",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-Host-Transfer-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-Identifiability-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-21",
+      "function": "pruned_subnetwork_cue_fragility_audit",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.dual_ledger_and_cortical",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy02-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-22",
+      "function": "three_axis_pareto_dag_tier_propagation",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.governance_and_synthesis",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math08-A-v3",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-23",
+      "function": "logarithmic_aging_drift_regime_classifier",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.governance_and_synthesis",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Series-VII-Enter-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-24",
+      "function": "four_diagnostic_operational_synthesis",
+      "family": "baseline_mathematical_suite",
+      "module": "enter_neuro.grok_algorithms.governance_and_synthesis",
+      "priority": "BASELINE",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-Em13-Unified-Synthesis",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-25",
+      "function": "minimal_observable_supply",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Coeff-Supply-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-26",
+      "function": "joint_nullspace_defect",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Fibre-Res-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-27",
+      "function": "conditional_fibre_refinement",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-28",
+      "function": "hidden_rule_bayes_ceiling",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-D",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-29",
+      "function": "observational_equivalence_partition",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-30",
+      "function": "hypercube_affinity_risk_audit",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math02-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-31",
+      "function": "observation_deadline_inversion",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "I-D-Deadline-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-32",
+      "function": "nonlinear_identifiability_gap",
+      "family": "observability",
+      "module": "enter_neuro.extended.observability",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em13-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Fibre-Res-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-33",
+      "function": "complete_accessible_memory_audit",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-34",
+      "function": "delayed_query_benchmark",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-35",
+      "function": "query_freshness_audit",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-36",
+      "function": "persistent_register_control",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-37",
+      "function": "distributed_population_recovery",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math02-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-38",
+      "function": "retained_weight_inversion",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P2",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math02-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-39",
+      "function": "temporal_information_half_life",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em10-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-40",
+      "function": "multirate_observability_gramian",
+      "family": "temporal_memory",
+      "module": "enter_neuro.extended.memory",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em10-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-41",
+      "function": "cue_margin_certificate",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-42",
+      "function": "pruning_schedule_equivalence",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-43",
+      "function": "recurrent_perturbation_certificate",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.recurrent",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-44",
+      "function": "structural_memory_index",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-45",
+      "function": "repair_budget_optimizer",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-46",
+      "function": "rule_switch_observability",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.recurrent",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-D",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-47",
+      "function": "probe_attribution_decomposition",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-48",
+      "function": "equal_performance_stress_gap",
+      "family": "neural_resilience",
+      "module": "enter_neuro.extended.resilience",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-49",
+      "function": "effective_rank_spectrum",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math04-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-50",
+      "function": "spectral_subspace_stability",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-51",
+      "function": "local_global_gluing_audit",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em09-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Fibre-Res-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-52",
+      "function": "persistent_cycle_stability",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P2",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Chrono-NoClock-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-53",
+      "function": "cross_checkpoint_geometry_transport",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math06-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-54",
+      "function": "multiscale_geometry_commutator",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.geometry",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-Smoothing-Residue-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-55",
+      "function": "representation_tail_budget",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.capacity",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-56",
+      "function": "codebook_effective_capacity",
+      "family": "representation_geometry",
+      "module": "enter_neuro.extended.capacity",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math04-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-57",
+      "function": "scheduled_ancestor_audit",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy04-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-58",
+      "function": "observation_boundary_audit",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-59",
+      "function": "multimodal_coupling_bounds",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-60",
+      "function": "cross_modal_redundancy_synergy",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-61",
+      "function": "temporal_directionality_controls",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "STANDARD_EXTENSION",
+      "documentary_sources": [],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-62",
+      "function": "population_overlap_audit",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-Host-Transfer-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-63",
+      "function": "mechanism_nonuniqueness_audit",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-64",
+      "function": "matched_intervention_contrast",
+      "family": "multimodal_inference",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-D",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-65",
+      "function": "hierarchical_exchangeability_audit",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-66",
+      "function": "cluster_effective_sample_size",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "STANDARD_EXTENSION",
+      "documentary_sources": [],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-67",
+      "function": "missingness_sensitivity_envelope",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-68",
+      "function": "groupwise_calibration_shift",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "STANDARD_EXTENSION",
+      "documentary_sources": [],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-69",
+      "function": "polynomial_drift_annihilator",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.drift",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-DM-Mind-Obs-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-DM-Mind-Obs-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-70",
+      "function": "sequential_evidence_portfolio",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math07-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-71",
+      "function": "nested_uncertainty_propagation",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "COMPOSITE_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Psy03-C",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math08-A-v3",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-72",
+      "function": "replication_consistency_audit",
+      "family": "statistical_reliability",
+      "module": "enter_neuro.extended.uncertainty",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "DOCUMENTARY_TRANSFER",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math08-A-v3",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-73",
+      "function": "neural_fibre_resolution_engine",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.fibre_resolution",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Coeff-Supply-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Fibre-Res-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-74",
+      "function": "token_information_survival_atlas",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.survival_atlas",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "EntPhil-v2",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-75",
+      "function": "counterfactual_codebook_ablation",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.capacity",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math01-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Red06-K",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-76",
+      "function": "cross_scale_observability_frontier",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.survival_atlas",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math08-A-v3",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em09-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-77",
+      "function": "neural_evidence_transport_matrix",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.multimodal",
+      "priority": "P1",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Dual-Ledger-Host-Transfer-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-78",
+      "function": "ambiguity_aware_selective_decoder",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.selective_decoder",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-B",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Big-Obs-Fibre-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-79",
+      "function": "counterexample_guided_neural_audit",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.counterexamples",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "X-Enter",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "En03-A",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    },
+    {
+      "algorithm_id": "EN-ALG-80",
+      "function": "enter_neural_evidence_compiler",
+      "family": "original_integrated_designs",
+      "module": "enter_neuro.extended.evidence",
+      "priority": "P0",
+      "status": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+      "evidence_level": "LEVEL_3_SYNTHETIC_PROPERTY_VERIFICATION",
+      "provenance_class": "ORIGINAL_PROPOSAL",
+      "documentary_sources": [
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Math08-A-v3",
+          "role": "DOCUMENTARY_ANALOGY"
+        },
+        {
+          "author": "Ngo Cheung",
+          "manuscript": "Em07-Em13-Unified-Synthesis",
+          "role": "DOCUMENTARY_ANALOGY"
+        }
+      ],
+      "transfer_status": "ANALOGY_DECLARED",
+      "is_premise": false,
+      "BAR_INCREMENT": 0,
+      "host_c_created": false,
+      "cortical_register_bar": "0/3",
+      "time_machine_bar": "0/3",
+      "bar_increment": 0,
+      "biological_mechanism_identified": false,
+      "causal_identification_established": false,
+      "quantum_process_identified": false,
+      "clinical_validity_established": false,
+      "independent_replication": false,
+      "mathematical_novelty_verified": false
+    }
+  ],
+  "conjectures_15": [
+    {
+      "conjecture_id": "EN-CONJ-001",
+      "statement": "Temporal context reduces task ambiguity",
+      "algorithms": [
+        "EN-ALG-27",
+        "EN-ALG-39",
+        "EN-ALG-73"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-002",
+      "statement": "Some codebooks are predictively redundant",
+      "algorithms": [
+        "EN-ALG-56",
+        "EN-ALG-75"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-003",
+      "statement": "Population aggregation recovers distributed signal",
+      "algorithms": [
+        "EN-ALG-37"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-004",
+      "statement": "Quantization preserves some targets better than others",
+      "algorithms": [
+        "EN-ALG-74"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-005",
+      "statement": "Reconstruction quality and target recovery can diverge",
+      "algorithms": [
+        "EN-ALG-26",
+        "EN-ALG-74"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-006",
+      "statement": "Minimal measurement sets vary by task",
+      "algorithms": [
+        "EN-ALG-25",
+        "EN-ALG-73"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-007",
+      "statement": "Equivalent clean scores conceal stress differences",
+      "algorithms": [
+        "EN-ALG-48"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-008",
+      "statement": "Session metadata explains part of apparent prediction",
+      "algorithms": [
+        "EN-ALG-33",
+        "EN-ALG-65"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-009",
+      "statement": "Cross-scale representation disagreement predicts instability",
+      "algorithms": [
+        "EN-ALG-54",
+        "EN-ALG-76"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-010",
+      "statement": "Ambiguity-aware abstention improves selective performance",
+      "algorithms": [
+        "EN-ALG-78"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-011",
+      "statement": "Cross-cohort transfer is asymmetric",
+      "algorithms": [
+        "EN-ALG-77"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-012",
+      "statement": "Additional modalities reduce specific nullspace defects",
+      "algorithms": [
+        "EN-ALG-26",
+        "EN-ALG-40"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-013",
+      "statement": "Fine temporal information is more sensitive to pooling",
+      "algorithms": [
+        "EN-ALG-39",
+        "EN-ALG-74"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-014",
+      "statement": "Finite observation equivalence conceals mechanism diversity",
+      "algorithms": [
+        "EN-ALG-29",
+        "EN-ALG-63"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    },
+    {
+      "conjecture_id": "EN-CONJ-015",
+      "statement": "Redundant measurement selection improves failure tolerance",
+      "algorithms": [
+        "EN-ALG-73"
+      ],
+      "is_premise": false,
+      "BAR_INCREMENT": 0
+    }
+  ]
+}

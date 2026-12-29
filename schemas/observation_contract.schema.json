@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/cheungngo/enter-neuro/schemas/observation_contract.schema.json",
+  "title": "ENTER-NEURO Observation Contract Schema (v0.3.0)",
+  "type": "object",
+  "required": [
+    "contract_id",
+    "permitted_inputs",
+    "target_outputs",
+    "memory_policy",
+    "permitted_controls",
+    "max_lookahead_steps",
+    "allows_subject_identity",
+    "allows_session_metadata"
+  ],
+  "properties": {
+    "contract_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "permitted_inputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "target_outputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "memory_policy": {
+      "type": "string"
+    },
+    "permitted_controls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "max_lookahead_steps": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "allows_subject_identity": {
+      "type": "boolean"
+    },
+    "allows_session_metadata": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}

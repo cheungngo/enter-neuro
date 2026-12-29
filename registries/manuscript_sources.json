@@ -1,0 +1,242 @@
+{
+  "schema": "ENTER-NEURO-MANUSCRIPT-SOURCES/0.3.0",
+  "source_companion": "https://enter.grok.me",
+  "author": "Ngo Cheung",
+  "transfer_policy": {
+    "transfer_status": "ANALOGY_DECLARED",
+    "is_premise": false,
+    "BAR_INCREMENT": 0,
+    "host_c_created": false,
+    "cortical_register_bar": "0/3",
+    "time_machine_bar": "0/3"
+  },
+  "scientific_policy": {
+    "biological_mechanism_identified": false,
+    "causal_identification_established": false,
+    "quantum_process_identified": false,
+    "clinical_validity_established": false,
+    "independent_replication": false,
+    "mathematical_novelty_verified": false
+  },
+  "manuscript_count": 23,
+  "manuscripts": [
+    {
+      "manuscript": "Math00-A",
+      "author": "Ngo Cheung",
+      "structure": "Recovery conventions & metric separation",
+      "algorithms": [
+        "EN-ALG-01"
+      ]
+    },
+    {
+      "manuscript": "Math00-B",
+      "author": "Ngo Cheung",
+      "structure": "Seven access contracts & decoder inventory",
+      "algorithms": [
+        "EN-ALG-01",
+        "EN-ALG-33"
+      ]
+    },
+    {
+      "manuscript": "Math01-A",
+      "author": "Ngo Cheung",
+      "structure": "Spectral stability & subspace perturbation",
+      "algorithms": [
+        "EN-ALG-09",
+        "EN-ALG-50",
+        "EN-ALG-56",
+        "EN-ALG-75"
+      ]
+    },
+    {
+      "manuscript": "Math02-A",
+      "author": "Ngo Cheung",
+      "structure": "Generating polynomial & retained-weight inversion",
+      "algorithms": [
+        "EN-ALG-38"
+      ]
+    },
+    {
+      "manuscript": "Math02-B",
+      "author": "Ngo Cheung",
+      "structure": "Population vs individual channel recovery",
+      "algorithms": [
+        "EN-ALG-37"
+      ]
+    },
+    {
+      "manuscript": "Math02-C",
+      "author": "Ngo Cheung",
+      "structure": "Hypercube statistical affinity lower bounds",
+      "algorithms": [
+        "EN-ALG-30"
+      ]
+    },
+    {
+      "manuscript": "Math03-C",
+      "author": "Ngo Cheung",
+      "structure": "Truncation tail budgets",
+      "algorithms": [
+        "EN-ALG-12",
+        "EN-ALG-55"
+      ]
+    },
+    {
+      "manuscript": "Math04-A",
+      "author": "Ngo Cheung",
+      "structure": "Distinct notions of algebraic/spectral rank",
+      "algorithms": [
+        "EN-ALG-49",
+        "EN-ALG-56"
+      ]
+    },
+    {
+      "manuscript": "Math06-B",
+      "author": "Ngo Cheung",
+      "structure": "Schoenberg Gram embeddability & geometry transport",
+      "algorithms": [
+        "EN-ALG-13",
+        "EN-ALG-53"
+      ]
+    },
+    {
+      "manuscript": "Math07-A",
+      "author": "Ngo Cheung",
+      "structure": "Predictable-variance Freedman & sequential portfolios",
+      "algorithms": [
+        "EN-ALG-17",
+        "EN-ALG-70"
+      ]
+    },
+    {
+      "manuscript": "Math08-A-v3",
+      "author": "Ngo Cheung",
+      "structure": "Multi-axis partial-order tier propagation",
+      "algorithms": [
+        "EN-ALG-22",
+        "EN-ALG-72",
+        "EN-ALG-80"
+      ]
+    },
+    {
+      "manuscript": "Coeff-Supply-A",
+      "author": "Ngo Cheung",
+      "structure": "Hitting-set separation & minimal observable supply",
+      "algorithms": [
+        "EN-ALG-25",
+        "EN-ALG-73"
+      ]
+    },
+    {
+      "manuscript": "Big-Obs-Fibre-A",
+      "author": "Ngo Cheung",
+      "structure": "Conditional observational ambiguity & joint fibres",
+      "algorithms": [
+        "EN-ALG-02",
+        "EN-ALG-03",
+        "EN-ALG-27",
+        "EN-ALG-59",
+        "EN-ALG-73"
+      ]
+    },
+    {
+      "manuscript": "Fibre-Res-A",
+      "author": "Ngo Cheung",
+      "structure": "Joint nullspace defects & invisible target directions",
+      "algorithms": [
+        "EN-ALG-26",
+        "EN-ALG-32",
+        "EN-ALG-51",
+        "EN-ALG-73"
+      ]
+    },
+    {
+      "manuscript": "I-D-Deadline-A",
+      "author": "Ngo Cheung",
+      "structure": "Minimum certified observation duration inversion",
+      "algorithms": [
+        "EN-ALG-31"
+      ]
+    },
+    {
+      "manuscript": "Psy01-A",
+      "author": "Ngo Cheung",
+      "structure": "Cue margins, pruning schedule equivalence & stress gaps",
+      "algorithms": [
+        "EN-ALG-21",
+        "EN-ALG-41",
+        "EN-ALG-42",
+        "EN-ALG-48"
+      ]
+    },
+    {
+      "manuscript": "Psy03-B",
+      "author": "Ngo Cheung",
+      "structure": "Damage persistence & structural repair optimization",
+      "algorithms": [
+        "EN-ALG-44",
+        "EN-ALG-45"
+      ]
+    },
+    {
+      "manuscript": "Psy03-C",
+      "author": "Ngo Cheung",
+      "structure": "Recurrent perturbation certificates & probe attribution",
+      "algorithms": [
+        "EN-ALG-36",
+        "EN-ALG-43",
+        "EN-ALG-47",
+        "EN-ALG-65"
+      ]
+    },
+    {
+      "manuscript": "Psy03-D",
+      "author": "Ngo Cheung",
+      "structure": "Hidden-rule Bayes ceilings & matched interventions",
+      "algorithms": [
+        "EN-ALG-28",
+        "EN-ALG-46",
+        "EN-ALG-64"
+      ]
+    },
+    {
+      "manuscript": "Psy04-A",
+      "author": "Ngo Cheung",
+      "structure": "Two-bit delayed-query bottleneck benchmark",
+      "algorithms": [
+        "EN-ALG-34",
+        "EN-ALG-39"
+      ]
+    },
+    {
+      "manuscript": "Psy04-B",
+      "author": "Ngo Cheung",
+      "structure": "Complete accessible decoder state & scheduled ancestors",
+      "algorithms": [
+        "EN-ALG-33",
+        "EN-ALG-35",
+        "EN-ALG-57"
+      ]
+    },
+    {
+      "manuscript": "En03-A",
+      "author": "Ngo Cheung",
+      "structure": "Observation boundaries, equivalence partitions & nonuniqueness",
+      "algorithms": [
+        "EN-ALG-29",
+        "EN-ALG-36",
+        "EN-ALG-58",
+        "EN-ALG-63"
+      ]
+    },
+    {
+      "manuscript": "Dual-Ledger-DM-Mind-Obs-A/B",
+      "author": "Ngo Cheung",
+      "structure": "ABBA & polynomial drift cancellation experimental design",
+      "algorithms": [
+        "EN-ALG-18",
+        "EN-ALG-69"
+      ]
+    }
+  ]
+}
