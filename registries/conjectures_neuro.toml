@@ -1,0 +1,37 @@
+# Non-Premise Neural Token Conjecture Register (inspired by enter.grok.me/conjectures)
+schema_version = "2.0.0"
+source_reference = "https://enter.grok.me/conjectures"
+is_premise = false
+bar_increment = 0
+
+[[conjectures]]
+conjecture_id = "EN-CONJ-001"
+cluster = "Reach"
+analog_source = "Series-I-IB-Enter-A (conj:epoch)"
+statement = "Smaller observational sensor/voxel reach induces strictly larger optimal waveform recovery error bounded below by p(1 - 1/d^2) under matched task families."
+is_premise = false
+bar_increment = 0
+
+[[conjectures]]
+conjecture_id = "EN-CONJ-002"
+cluster = "Records and residuals"
+analog_source = "Series-I-IB-Enter-A (conj:history)"
+statement = "Out-of-fold cognitive/clinical state decoding from discrete BrainToken cuts cannot exceed min(1, m/N) without external side-channel leakage."
+is_premise = false
+bar_increment = 0
+
+[[conjectures]]
+conjecture_id = "EN-CONJ-003"
+cluster = "Clocks"
+analog_source = "Clock-Bandwidth-A/B (conj:clock)"
+statement = "Tokenized neural oscillatory clocks of discrete phase-orbit dimension D approach bandwidth fraction (D-1)/D up to additive preparation and readout noise."
+is_premise = false
+bar_increment = 0
+
+[[conjectures]]
+conjecture_id = "EN-CONJ-004"
+cluster = "Decoupling"
+analog_source = "Psy01-A, Psy03-A, Dual-Ledger-DM-Mind-Obs-A"
+statement = "Cortical SST/KCC2 transcriptional deficits manifest as selectivity-fragility phase transitions in pruned 64-D BrainToken coupling graphs after ABBA drift cancellation."
+is_premise = false
+bar_increment = 0

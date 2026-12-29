@@ -1,0 +1,41 @@
+schema = "ENTER-NEURO-INVARIANTS/1.0"
+
+[[invariants]]
+id = "NEURO-INV-001"
+title = "Locked BAR_INCREMENT = 0"
+rule = "BAR_INCREMENT remains locked at 0 across all modules; computational neural tokenization never promotes clinical/wet-lab bar status."
+
+[[invariants]]
+id = "NEURO-INV-002"
+title = "Reason-Preserving Lifted Missingness (bot_MISS != 0.0)"
+rule = "Missing, masked, underpowered, or degenerate neural metrics return NeuroLifted.missing(reason) and serialize as bot_MISS[<REASON>], never 0.0 or NaN."
+
+[[invariants]]
+id = "NEURO-INV-003"
+title = "Sample-Mask Exclusion on Decoded Waveforms"
+rule = "Because BrainToken decode() and to_physical() fill unobserved positions with 0.0, all fidelity metrics and downstream statistics operate strictly on window.mask == True."
+
+[[invariants]]
+id = "NEURO-INV-004"
+title = "Cross-Species Codebook Index Non-Equivalence Firewall"
+rule = "Raw codebook IDs [0..4095] are never compared directly across distinct human, monkey, and mouse neural checkpoints; cross-species comparisons require CKA/RSA or shared behavior-checkpoint anchors."
+
+[[invariants]]
+id = "NEURO-INV-005"
+title = "Donor-Clustered Bell-McCaffrey CR2 Aggregation"
+rule = "Multi-window or multi-channel recordings are aggregated to donor pseudobulk or analyzed with genuine leverage-adjusted CR2 sandwich covariance and Satterthwaite df."
+
+[[invariants]]
+id = "NEURO-INV-006"
+title = "Non-Zero Minimum Empirical Permutation P-Value"
+rule = "Circular time-shift and Moran spectral permutation tests enforce p_emp = (1 + count) / (1 + B), bounded below by 1 / (B + 1)."
+
+[[invariants]]
+id = "NEURO-INV-007"
+title = "Narrow ImportError Backend Delegation"
+rule = "Optional enter-core, enter-cell, and braintoken integrations catch ImportError only, never broad Exception."
+
+[[invariants]]
+id = "NEURO-INV-008"
+title = "Reference Backend Separation (ADR-004 / ADR-005)"
+rule = "Deterministic PQ reference runs carry REFERENCE_BACKEND_ONLY flags and cannot impersonate pretrained BrainToken Safetensors checkpoints."

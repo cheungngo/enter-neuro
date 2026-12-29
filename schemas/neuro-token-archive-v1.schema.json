@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EnterNeuroTokenArchiveMetadata",
+  "type": "object",
+  "required": [
+    "schema",
+    "entry",
+    "species",
+    "backend_mode",
+    "checkpoint_sha256",
+    "n_tokens",
+    "n_codebooks",
+    "grid",
+    "ids_sha256",
+    "reconstruction_gate_status",
+    "bar_increment"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ENTER-NEURO-ARCHIVE/1.0"
+    },
+    "entry": {
+      "type": "string"
+    },
+    "species": {
+      "type": "string"
+    },
+    "backend_mode": {
+      "type": "string",
+      "enum": [
+        "LIVE_BRAINTOKEN",
+        "DETERMINISTIC_PQ_REFERENCE"
+      ]
+    },
+    "checkpoint_sha256": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64
+    },
+    "n_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "n_codebooks": {
+      "const": 8
+    },
+    "grid": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "ids_sha256": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64
+    },
+    "reconstruction_gate_status": {
+      "type": "string",
+      "enum": [
+        "PASS",
+        "QUARANTINED_BOT_MISS",
+        "NOT_EVALUATED"
+      ]
+    },
+    "reconstruction_r2": {
+      "type": [
+        "number",
+        "string"
+      ]
+    },
+    "bar_increment": {
+      "const": 0
+    }
+  },
+  "additionalProperties": true
+}

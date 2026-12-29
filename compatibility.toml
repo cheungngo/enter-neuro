@@ -1,0 +1,37 @@
+[package]
+name = "enter-neuro"
+version = "0.2.0"
+sis_version = "4.4"
+kis_version = "2.0"
+bar_increment = 0
+adr_005_quarantine = true
+
+[python]
+requires = ">=3.10"
+
+[upstream_tokenizers]
+braintoken = ">=0.1.0"
+checkpoints = [
+    "baai-brain/braintoken-1221-human",
+    "baai-brain/braintoken-1221-monkey",
+    "baai-brain/braintoken-1221-mouse",
+    "baai-brain/braintoken-1221-behavior",
+]
+
+[enter_siblings]
+enter-core = ">=2.1.0"
+enter-cell = ">=0.1.0"
+enter-spatial = ">=0.1.0"
+cgr-enter = ">=8.1.0"
+enter-conjectures = ">=145.0.0"
+
+[enter_grok_companion]
+source_url = "https://enter.grok.me"
+policy = "DOCUMENTARY_INSPIRATION_ONLY_UNTIL_INDEPENDENT_TARGET_PROOF"
+transfer_status = "ANALOGY_DECLARED"
+is_premise = false
+host_c_rejected = true
+cortical_register_bar = "0/3"
+time_machine_bar = "0/3"
+algorithms_implemented = 24
+emergence_bridges_mapped = 11

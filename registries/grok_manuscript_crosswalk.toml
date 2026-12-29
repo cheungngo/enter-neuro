@@ -1,0 +1,77 @@
+# Exhaustive Documentary Crosswalk to enter.grok.me (Enter Calculus Companion)
+# Standing rule: Analogs, not identifications. No manuscript is imported as a premise.
+schema = "ENTER-NEURO-GROK-CROSSWALK/2.0"
+source_companion = "https://enter.grok.me"
+policy = "DOCUMENTARY_INSPIRATION_ONLY_UNTIL_INDEPENDENT_TARGET_PROOF"
+default_transfer_status = "ANALOGY_DECLARED"
+is_premise = false
+host_c_rejected = true
+cortical_register_bar = "0/3"
+time_machine_bar = "0/3"
+bar_increment = 0
+
+[[emergence_bridges]]
+bridge_id = "EM-C01"
+title = "Residual reconstruction"
+neuro_algorithm = "EN-ALG-01, EN-ALG-02"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C02"
+title = "Geometry from distinguishability"
+neuro_algorithm = "EN-ALG-13"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C03"
+title = "Echo tomography"
+neuro_algorithm = "EN-ALG-14"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C04"
+title = "Common correction space"
+neuro_algorithm = "EN-ALG-16"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C05"
+title = "Partial response to the kernel"
+neuro_algorithm = "EN-ALG-04"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C06"
+title = "Relational-clock consistency"
+neuro_algorithm = "EN-ALG-05, EN-ALG-06, EN-ALG-07"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C07"
+title = "Selected stress to dynamics"
+neuro_algorithm = "EN-ALG-20"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C08"
+title = "Recovery as access"
+neuro_algorithm = "EN-ALG-10, EN-ALG-12"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C09"
+title = "Residual-sector identifiability"
+neuro_algorithm = "EN-ALG-15"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C10"
+title = "Return accounting"
+neuro_algorithm = "EN-ALG-11, EN-ALG-19"
+transfer_status = "ANALOGY_DECLARED"
+
+[[emergence_bridges]]
+bridge_id = "EM-C11"
+title = "Concentration and stable geometry"
+neuro_algorithm = "EN-ALG-17, EN-ALG-24"
+transfer_status = "ANALOGY_DECLARED"

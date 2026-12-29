@@ -1,0 +1,255 @@
+{
+  "schema": "ENTER-SHA256-MANIFEST/2.0",
+  "package": "enter-neuro/0.2.0",
+  "generated_utc": "2026-12-29T07:01:45Z",
+  "file_count": 49,
+  "merkle_root": "9976054a0146b8eec2da65fd031e760af2db87443b607bfd4501f4e328d1506e",
+  "bar_increment": 0,
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "49024190289211b7e2932ca29f5d0e33e73becb47d4aa51ff7a58921229f1215",
+      "bytes": 929
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "2e4712fb838ad9e78280d8e60c974509d2bfbc1924f92bfce0823ef6937a21fe",
+      "bytes": 129
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "8a7f837e3f6d46f33b11ecb0ea66383a282b2291888f58d2b9d022223e18f4f6",
+      "bytes": 2177
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "bd569b486b474dda9497850453a2fb53104b88068fe8065d2f0641d62aad1fe0",
+      "bytes": 599
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "04fba0e176fc366b305b5ab6720f2dfbbb2798362612ab6ce9bcf55d89c4c053",
+      "bytes": 1102
+    },
+    {
+      "path": "README.md",
+      "sha256": "a0db027a4809b96a6703dbba493ed7aa1be0d4236d2b4ed52dbd2073558797f1",
+      "bytes": 6576
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "661c4f4b5a5496109d3162e98581a3cc563239616a4ea7fbc551b156d0b2ee83",
+      "bytes": 1254
+    },
+    {
+      "path": "compatibility.toml",
+      "sha256": "6f02744864869d662a4dfba485177781cb833a90a0516371ae9cab5e00580922",
+      "bytes": 859
+    },
+    {
+      "path": "examples/grok_exhaustive_neuro_workbench.py",
+      "sha256": "9283ed43c1cbd63a328fb81d4864d8c0ea50335b56a675ab656c8f641d027c7f",
+      "bytes": 4886
+    },
+    {
+      "path": "examples/pilot_scz_sst_conjecture.py",
+      "sha256": "aa2a9d0bed79e37c3a9ecfccce652b2ddbb2c727f39411877a9c22f0fa0cb0cc",
+      "bytes": 4478
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "9754b93c47769536897e3763393a18478a86dc61a4a31d99275469d8b4def4af",
+      "bytes": 1722
+    },
+    {
+      "path": "registries/conjectures_neuro.toml",
+      "sha256": "bc9f896a8fbc914d4daf941ac63bc8942448c46f2f649b17b13f0d048ebe283a",
+      "bytes": 1526
+    },
+    {
+      "path": "registries/grok_manuscript_crosswalk.toml",
+      "sha256": "314955c41d68d0d0e2db055b7ddeb119a50ee6a8ec24ed2ca76e8e1b6dabddfa",
+      "bytes": 2167
+    },
+    {
+      "path": "registries/invariants.toml",
+      "sha256": "39afa8cffa5e14851a3eb1e1e5d855cd4070b75fce41abf94e5bbcf442b89b76",
+      "bytes": 2029
+    },
+    {
+      "path": "registries/modalities.toml",
+      "sha256": "82b479324de3f3db6a559a51f9fb3c7460bc913e15520d909ce66a5debb30474",
+      "bytes": 3629
+    },
+    {
+      "path": "schemas/neuro-kis2-bridge-v1.schema.json",
+      "sha256": "cb2cc0c588168c700d613811c4ad8a4c7979d1055284a465337d246d79331e71",
+      "bytes": 856
+    },
+    {
+      "path": "schemas/neuro-token-archive-v1.schema.json",
+      "sha256": "f54df52a3f3a7b2150d8d4d595ad9212f4c8d5f64d7b255a191582440ae04b2c",
+      "bytes": 1440
+    },
+    {
+      "path": "src/enter_neuro/__init__.py",
+      "sha256": "258d525ea3544e6999aab2e7762c5272b376d94d870868206037df71cf00a916",
+      "bytes": 7716
+    },
+    {
+      "path": "src/enter_neuro/__main__.py",
+      "sha256": "5c7e1069d6cc954af720817dc77faa3b511db7b3c8497645dd0102ed57247d2c",
+      "bytes": 183
+    },
+    {
+      "path": "src/enter_neuro/_compat.py",
+      "sha256": "8f2a76773d4630bef636e191142929560afb82bea31e1a01a1be1e110080b6b2",
+      "bytes": 13870
+    },
+    {
+      "path": "src/enter_neuro/_version.py",
+      "sha256": "f0183b27163b752e1292567357fa2fe1059471f0b5d82eba32c743181f31d2a3",
+      "bytes": 312
+    },
+    {
+      "path": "src/enter_neuro/adapter.py",
+      "sha256": "0d6d5b4da06a371572326151ce365cceeb2622fce2e0a2cfb9af33c85e0f484d",
+      "bytes": 25303
+    },
+    {
+      "path": "src/enter_neuro/ast_guard.py",
+      "sha256": "57f0f007a64d61d24f42c4dd75316821104b7c228e836ce9dd79f86012075baa",
+      "bytes": 8478
+    },
+    {
+      "path": "src/enter_neuro/calibration.py",
+      "sha256": "f0dfb871f4dbfe87c32f6403f92a7cd2cacee76730eb18ecd46d34f58358b5d0",
+      "bytes": 13611
+    },
+    {
+      "path": "src/enter_neuro/cli.py",
+      "sha256": "5821a668577df8d6d61873ab8cfa7d48a410bed0d6963aed58fb2e212d535949",
+      "bytes": 8103
+    },
+    {
+      "path": "src/enter_neuro/firewalls.py",
+      "sha256": "93f0a35c8ade10c72086dfc460c3e2e612f55a3cfad203a55df43c73997410fe",
+      "bytes": 24862
+    },
+    {
+      "path": "src/enter_neuro/gates.py",
+      "sha256": "233f10419d613d72f2f99631d28a21d57b66462cc85fdcf2c2b1e3d4836ecfe6",
+      "bytes": 8517
+    },
+    {
+      "path": "src/enter_neuro/grok_algorithms/__init__.py",
+      "sha256": "0b92680e0f1b72698c883b03a67c2fc7b89da4f997889aa27beb68e0f4fda920",
+      "bytes": 4282
+    },
+    {
+      "path": "src/enter_neuro/grok_algorithms/_catalog.py",
+      "sha256": "5875ed31a65dfe3b29e4fb5197ede533da527c8dff0d96d38b0e9c8b8b8976fc",
+      "bytes": 10727
+    },
+    {
+      "path": "src/enter_neuro/grok_algorithms/channels_and_thermal.py",
+      "sha256": "aeb92c455ab1f1b1f008e2b52428d22c8f64ed930191968e5f4c41030cd21657",
+      "bytes": 14230
+    },
+    {
+      "path": "src/enter_neuro/grok_algorithms/clocks_and_holonomy.py",
+      "sha256": "15eb924e25ac6d08f1ff6b5ce879804081980ae3728c2bc7c76240ad6c45a3f6",
+      "bytes": 16407
+    },
+    {
+      "path": "src/enter_neuro/grok_algorithms/dual_ledger_and_cortical.py",
+      "sha256": "0d68f13d93e4d2a5854424a54550357385662c3452874f2dd5cbb4e73f1fd9fb",
+      "bytes": 23711
+    },
+    {
+      "path": "src/enter_neuro/grok_algorithms/emergence_and_tomography.py",
+      "sha256": "cc8a31ae34da26ffcf01e4aeeb8a6de5897e630d1f5ceeb3b0a353c7a32370e9",
+      "bytes": 17321
+    },
+    {
+      "path": "src/enter_neuro/grok_algorithms/governance_and_synthesis.py",
+      "sha256": "1f1b1bff38b2e884aeff5a89b01ca973371a6639ed386cebc5c45114f1e905bd",
+      "bytes": 14239
+    },
+    {
+      "path": "src/enter_neuro/grok_algorithms/readout_and_fibres.py",
+      "sha256": "4cfa5350a815bf46d49988c507253507242d05399ebcb9189cd807ad87beb198",
+      "bytes": 16579
+    },
+    {
+      "path": "src/enter_neuro/kis_bridge.py",
+      "sha256": "a54a60fd82c3f28011f4f86c67a3ef4f377b7dd01e1f3b2e0b5b88efc361e161",
+      "bytes": 12923
+    },
+    {
+      "path": "src/enter_neuro/registry.py",
+      "sha256": "173b7069f1cb513991fa66df1ad365692468ef68f2243b1e8b6fc580280daac8",
+      "bytes": 6822
+    },
+    {
+      "path": "src/enter_neuro/sliding_window.py",
+      "sha256": "c2e264d39267ff56e85332fafe3488c4f7fc494ccf83c19125471a556602d29e",
+      "bytes": 6708
+    },
+    {
+      "path": "src/enter_neuro/spatial_bridge.py",
+      "sha256": "f5a19f2bac2d3da4337032775eafb846c09be83b6dbaa92d542f105e4a81bd2d",
+      "bytes": 11518
+    },
+    {
+      "path": "src/enter_neuro/summaries.py",
+      "sha256": "00650cece549b4125ec8759caea0958707be8b93105dcb60632a3a4c41eefc50",
+      "bytes": 23214
+    },
+    {
+      "path": "tests/test_adapter_and_gates.py",
+      "sha256": "04f253a1963943e3d0c32e059a3c3a54c15b3bb93e601f0ff31e887faaad3d21",
+      "bytes": 6092
+    },
+    {
+      "path": "tests/test_cli_and_ast_guards.py",
+      "sha256": "cdda74548df0514ef3534e9368a303267c203de0e3e4b0827646c3f95ec92580",
+      "bytes": 3538
+    },
+    {
+      "path": "tests/test_contracts_and_lifted.py",
+      "sha256": "3b6ea9d133dadef4b480d30c63d2f65ab54b110b6eb7101a57cf8256f49f20de",
+      "bytes": 3353
+    },
+    {
+      "path": "tests/test_firewalls_and_tost.py",
+      "sha256": "f6b0fc476bb0df018c8090a0f30e89007cfcc7d12e344fc3fa137d450c85caf4",
+      "bytes": 5015
+    },
+    {
+      "path": "tests/test_grok_algorithms_01_to_12.py",
+      "sha256": "f197ed273e57508c42045d3563413aaa024316ce65e554d32f169d610a39c9df",
+      "bytes": 9079
+    },
+    {
+      "path": "tests/test_grok_algorithms_13_to_24.py",
+      "sha256": "2714a8593929cce84dce5d74ba1f1ecc8d4a0086285b9680269c3b8872018996",
+      "bytes": 8681
+    },
+    {
+      "path": "tests/test_sliding_window_and_calibration.py",
+      "sha256": "e0f1339de287110ba965acffc146be8b54603ef337bf2c6cc2b13d2b01dcacc1",
+      "bytes": 3332
+    },
+    {
+      "path": "tests/test_spatial_and_kis2.py",
+      "sha256": "589e74bf86a90de23e0369c56db716847b823b98dc7b3f84fb12e425e82d61ff",
+      "bytes": 5588
+    },
+    {
+      "path": "tests/test_summaries_and_cr2.py",
+      "sha256": "ea9688316192c7809332ff425216c67069bf3b9f002eb22da275f2d0a6f5c1f5",
+      "bytes": 5355
+    }
+  ]
+}

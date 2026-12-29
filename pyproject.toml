@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enter-neuro"
+version = "0.2.0"
+description = "ENTER-NEURO: Audited BrainToken electrophysiological, neuroimaging, and behavioral bridge for ENTER-Genomics and ENTER-Conjectures (ENTER-SIS 4.4 / ENTER-KIS 2.0)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Ngo Cheung" },
+]
+keywords = [
+    "neuroscience",
+    "braintoken",
+    "electrophysiology",
+    "fmri",
+    "statistical-genetics",
+    "cr2",
+    "enter-genomics",
+    "enter-conjectures",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+braintoken = [
+    "braintoken>=0.1.0",
+    "torch>=2.4",
+    "safetensors>=0.5",
+    "huggingface-hub>=0.25",
+]
+enter = [
+    "enter-core>=2.1.0",
+    "enter-cell>=0.1.0",
+    "enter-spatial>=0.1.0",
+    "cgr-enter>=8.1.0",
+]
+dev = [
+    "pytest>=7.4",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+enter-neuro = "enter_neuro.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/cheungngo/enter-neuro"
+Repository = "https://github.com/cheungngo/enter-neuro"
+Issues = "https://github.com/cheungngo/enter-neuro/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

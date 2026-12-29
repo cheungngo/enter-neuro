@@ -1,0 +1,174 @@
+# Official BrainToken v0.1.0 Input Geometry & Checkpoint Registry
+schema = "ENTER-NEURO-MODALITIES/1.0"
+n_codebooks = 8
+codebook_size = 4096
+code_dim = 8
+latent_dim = 64
+
+[checkpoints.human]
+repo_id = "baai-brain/braintoken-1221-human"
+encoder_params = 356522304
+total_params = 784727118
+shared_across_species = false
+
+[checkpoints.monkey]
+repo_id = "baai-brain/braintoken-1221-monkey"
+encoder_params = 355000000
+total_params = 783000000
+shared_across_species = false
+
+[checkpoints.mouse]
+repo_id = "baai-brain/braintoken-1221-mouse"
+encoder_params = 322745024
+total_params = 717169940
+shared_across_species = false
+
+[checkpoints.behavior]
+repo_id = "baai-brain/braintoken-1221-behavior"
+encoder_params = 309799168
+total_params = 650268161
+shared_across_species = true
+
+[entries."human/eeg"]
+checkpoint = "human"
+layout = "grid_2d"
+canvas = [256, 3840]
+patch = [8, 8]
+unit = "V"
+rate_hz_range = [128.0, 1024.0]
+supports_to_physical = true
+
+[entries."human/ieeg"]
+checkpoint = "human"
+layout = "grid_2d"
+canvas = [256, 3840]
+patch = [8, 8]
+unit = "V"
+rate_hz_range = [128.0, 1024.0]
+supports_to_physical = true
+
+[entries."human/meg"]
+checkpoint = "human"
+layout = "grid_2d"
+canvas = [384, 2400]
+patch = [8, 8]
+unit = "T"
+rate_hz_range = [300.0, 1200.0]
+supports_to_physical = true
+
+[entries."human/fnirs"]
+checkpoint = "human"
+layout = "grid_2d"
+canvas = [128, 320]
+patch = [8, 8]
+unit = "mol/L"
+rate_hz_range = [4.0, 10.0]
+supports_to_physical = true
+
+[entries."human/fmri_dynamic"]
+checkpoint = "human"
+layout = "volume_4d"
+canvas = [2, 96, 96, 96]
+patch = [2, 8, 8, 8]
+unit = "z_bold"
+rate_hz_range = [0.2, 2.0]
+supports_to_physical = false
+
+[entries."human/fmri_static"]
+checkpoint = "human"
+layout = "volume_4d"
+canvas = [1, 96, 96, 96]
+patch = [1, 8, 8, 8]
+unit = "z_map"
+rate_hz_range = [0.0, 0.0]
+supports_to_physical = false
+
+[entries."monkey/eeg"]
+checkpoint = "monkey"
+layout = "grid_2d"
+canvas = [256, 3840]
+patch = [8, 8]
+unit = "V"
+rate_hz_range = [128.0, 1024.0]
+supports_to_physical = true
+
+[entries."monkey/ieeg"]
+checkpoint = "monkey"
+layout = "grid_2d"
+canvas = [256, 3840]
+patch = [8, 8]
+unit = "V"
+rate_hz_range = [128.0, 1024.0]
+supports_to_physical = true
+
+[entries."monkey/spike"]
+checkpoint = "monkey"
+layout = "grid_2d"
+canvas = [1024, 120]
+patch = [8, 4]
+unit = "spike_count"
+rate_hz_range = [5.0, 60.0]
+supports_to_physical = true
+
+[entries."monkey/calcium"]
+checkpoint = "monkey"
+layout = "grid_2d"
+canvas = [512, 60]
+patch = [8, 1]
+unit = "event_au"
+rate_hz_range = [1.0, 30.0]
+supports_to_physical = true
+
+[entries."monkey/fmri_dynamic"]
+checkpoint = "monkey"
+layout = "volume_4d"
+canvas = [2, 96, 96, 96]
+patch = [2, 8, 8, 8]
+unit = "z_bold"
+rate_hz_range = [0.2, 2.0]
+supports_to_physical = false
+
+[entries."monkey/fmri_static"]
+checkpoint = "monkey"
+layout = "volume_4d"
+canvas = [1, 96, 96, 96]
+patch = [1, 8, 8, 8]
+unit = "z_map"
+rate_hz_range = [0.0, 0.0]
+supports_to_physical = false
+
+[entries."mouse/eeg"]
+checkpoint = "mouse"
+layout = "grid_2d"
+canvas = [1, 5120]
+patch = [1, 8]
+unit = "V"
+rate_hz_range = [128.0, 1024.0]
+supports_to_physical = true
+
+[entries."mouse/spike"]
+checkpoint = "mouse"
+layout = "grid_2d"
+canvas = [1024, 120]
+patch = [8, 4]
+unit = "spike_count"
+rate_hz_range = [5.0, 60.0]
+supports_to_physical = true
+
+[entries."mouse/calcium"]
+checkpoint = "mouse"
+layout = "grid_2d"
+canvas = [512, 60]
+patch = [8, 1]
+unit = "dff"
+rate_hz_range = [1.0, 30.0]
+supports_to_physical = true
+
+[entries."behavior/continuous"]
+checkpoint = "behavior"
+layout = "grid_2d"
+canvas = [1, 7680]
+patch = [1, 8]
+unit = "physical_named"
+rate_hz_range = [0.5, 1000.0]
+supports_to_physical = true

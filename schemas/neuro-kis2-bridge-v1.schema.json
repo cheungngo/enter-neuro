@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EnterNeuroKIS2BridgeEnvelope",
+  "type": "object",
+  "required": [
+    "schema",
+    "kis_version",
+    "sis_version",
+    "entities",
+    "connections",
+    "missingness_tokens",
+    "bar_increment"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ENTER-NEURO-KIS2-BRIDGE/1.0"
+    },
+    "kis_version": {
+      "const": "2.0"
+    },
+    "sis_version": {
+      "const": "4.4"
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "missingness_tokens": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "bar_increment": {
+      "const": 0
+    }
+  },
+  "additionalProperties": false
+}
